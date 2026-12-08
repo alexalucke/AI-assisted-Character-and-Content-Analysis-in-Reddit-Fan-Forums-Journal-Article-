@@ -1,0 +1,19 @@
+label,n_comments,density_per_10k_words,pct_in_controversial_top_quarter,mean_comment_score
+serie,4788,102.86,21.6,31.6
+Captain America,2064,44.341,22.1,33.0
+gender,1437,30.871,25.2,32.6
+war,1011,21.719,31.7,27.6
+race_ethnicity,629,13.513,34.2,23.9
+Israeli,629,13.513,60.9,19.6
+militarism,628,13.491,23.9,24.6
+nationalism,602,12.933,62.0,19.9
+Red Hulk,545,11.708,17.4,52.4
+Sabra,314,6.746,57.0,36.5
+Jewish,297,6.38,72.7,10.4
+politics,250,5.371,55.2,33.4
+Palestinian,241,5.177,53.9,16.6
+Green/comic Hulk,220,4.726,20.0,57.4
+racism,158,3.394,53.8,21.8
+Black Widow,148,3.179,29.7,19.2
+Arab/Muslim,78,1.676,50.0,32.2
+feminism,5,0.107,40.0,6.0

@@ -1,0 +1,10 @@
+character,real_name,real_count,real_density,superhero,superhero_count,superhero_density,superhero_source,actor,actor_count,actor_density
+Captain America (Sam Wilson),Sam Wilson,463,14.04,Captain America,315,9.55,KWIC(strict),Anthony Mackie,362,10.98
+Red Hulk,Thaddeus Ross,273,8.28,Red Hulk,396,12.01,KWIC(strict),Harrison Ford,94,2.85
+Sabra,Ruth Bat-Seraph,31,0.94,Sabra,213,6.46,spaCy,Shira Haas,40,1.21
+Green/comic Hulk,Bruce Banner,66,2.00,Hulk,203,6.16,KWIC(strict),—,,
+Winter Soldier,Bucky Barnes,147,4.46,Winter Soldier,86,2.61,spaCy,Sebastian Stan,33,1.00
+Captain America (Steve Rogers),Steve Rogers,117,3.55,Captain America,58,1.76,KWIC(strict),Chris Evans,48,1.46
+Captain America (Isaiah Bradley),Isaiah Bradley,62,1.88,Captain America,4,0.12,KWIC(strict),Carl Lumbly,9,0.27
+The Leader,Samuel Sterns,11,0.33,—,,,,Tim Blake Nelson,65,1.97
+Joaquin Torres,Joaquin Torres,23,0.70,—,,,,Danny Ramirez,10,0.30
